@@ -1,0 +1,33 @@
+html{
+    scroll-behavior: smooth;
+}
+.carousel .carousel-item{
+    height:2000px
+}
+.carousel-item{
+    object-fit: cover;
+
+}
+.navbar{
+    padding-top: 15px;
+    font-size: 15px;
+    letter-spacing: 2px;
+
+}
+.navbar-nav li a{
+    color:white;
+    margin-right: 10px;
+}
+.navbar-nav li a:hover{
+    color:aquamarine;
+    border-bottom: 2px solid;
+}
+footer img{
+    width: 30px;
+    height: 30px;
+}
+footer ul{
+ display:flex;
+ flex-direction: row; 
+ flex-wrap: wrap;
+}
